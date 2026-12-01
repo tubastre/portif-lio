@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Matheus Santos Lima — Desenvolvimento de Sistemas</title>
+  <meta name="description" content="Portfólio de Matheus Santos Lima, estudante de Desenvolvimento de Sistemas no SENAI, com 10 projetos web publicados em HTML, CSS, JavaScript e Python. Em busca de estágio ou primeiro emprego.">
+  <meta name="theme-color" content="#071027">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://tubastre.github.io/Portifolio/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300b3ff'/%3E%3Cstop offset='1' stop-color='%237a5cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='%23021319'%3EMSL%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Matheus Santos Lima — Desenvolvimento de Sistemas">
+  <meta property="og:description" content="10 projetos web publicados, site para cliente real e foco em estágio ou primeiro emprego em desenvolvimento.">
+  <meta property="og:url" content="https://tubastre.github.io/Portifolio/">
+  <meta property="og:image" content="https://tubastre.github.io/Portifolio/foto.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+  <div id="mouseGlow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Matheus Santos Lima, ir para o início">
+        <span class="logo">MSL</span>
+        <span class="brand-name">Matheus Santos Lima</span>
+      </a>
+
+      <div class="nav-wrap">
+        <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+          <span class="burger-bars" aria-hidden="true"></span>
+        </button>
+
+        <nav class="menu" id="menu" aria-label="Principal">
+          <a href="#home" class="navlink">Início</a>
+          <a href="#about" class="navlink">Sobre</a>
+          <a href="#trajetoria" class="navlink">Trajetória</a>
+          <a href="#projects" class="navlink">Projetos</a>
+          <a href="#skills" class="navlink">Competências</a>
+          <a href="#contact" class="navlink">Contato</a>
+          <span class="menu-tools">
+            <a class="chip" href="curriculo-matheus-santos-lima.pdf" download="Curriculo-Matheus-Santos-Lima.pdf">📄 Baixar currículo</a>
+            <button class="chip toggle" id="themeToggle" type="button" aria-label="Alternar entre tema claro e escuro" aria-pressed="false">🌓 Tema</button>
+          </span>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card tilt glass" data-tilt="3">
+          <div class="hero-copy">
+            <span class="kicker">Nova Lima, MG — Técnico em Desenvolvimento de Sistemas</span>
+            <h1 class="display">
+              “<span class="hl">Unindo lógica, inovação e tecnologia</span> para transformar ideias em soluções reais.”
+            </h1>
+            <p class="sub" aria-live="off">Foco atual: <b id="typing">Desenvolvimento web (HTML, CSS e JavaScript)</b></p>
+            <p class="lead">
+              Estudante do <strong>SENAI</strong>, com <strong>10 projetos web publicados</strong> em HTML, CSS, JavaScript e Python, incluindo um site institucional feito para cliente real. Busco <strong>estágio ou primeiro emprego</strong> em desenvolvimento.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary ripple" href="#projects">Ver projetos</a>
+              <a class="btn btn-ghost ripple" href="curriculo-matheus-santos-lima.pdf" download="Curriculo-Matheus-Santos-Lima.pdf">Baixar currículo (PDF)</a>
+              <a class="btn btn-accent ripple" href="https://wa.me/5531990772324" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+            <ul class="hero-links" aria-label="Perfis online">
+              <li><a href="https://github.com/tubastre" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/matheus-santos-711b4230a" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="mailto:matheus.lima22684@gmail.com">E-mail</a></li>
+            </ul>
+          </div>
+          <figure class="hero-photo">
+            <img src="foto.jpg" onerror="this.onerror=null;this.src='img/foto.jpg'" alt="Retrato de Matheus Santos Lima sorrindo, em frente a uma parede de folhagem" width="576" height="709" fetchpriority="high">
+            <figcaption><span class="dot" aria-hidden="true"></span>Disponível para estágio ou primeiro emprego</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="about" class="section" data-reveal>
+      <div class="container">
+        <h2 class="section-title">// Sobre mim</h2>
+        <div class="about-grid">
+          <article class="about-card glass">
+            <p>
+              Estudo <strong>Desenvolvimento de Sistemas no SENAI</strong> e já publiquei 10 projetos web, entre eles um site institucional desenvolvido a partir do briefing de um cliente real. Nos últimos 12 meses concluí <strong>mais de 80 horas de cursos</strong> em programação, análise de dados com Power BI, hardware e inteligência artificial.
+            </p>
+            <p>
+              No estágio da <strong>Bloom Soluções</strong>, trabalhei com laudos e relatórios técnicos de inspeção veicular, onde precisão e organização dos registros faziam parte da rotina. Sou proativo, aprendo com facilidade, me comunico bem e gosto de resolver problemas.
+            </p>
+            <ul class="bullets">
+              <li>10 projetos publicados no GitHub Pages</li>
+              <li>Site institucional para cliente real</li>
+              <li>Experiência com rotinas administrativas e técnicas</li>
+            </ul>
+          </article>
+          <aside class="about-card links glass" aria-label="Perfis e currículo">
+            <h3>Perfis</h3>
+            <a class="row-link ripple" href="https://github.com/tubastre" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="row-link ripple" href="https://www.linkedin.com/in/matheus-santos-711b4230a" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="row-link ripple" href="curriculo-matheus-santos-lima.pdf" download="Curriculo-Matheus-Santos-Lima.pdf">Baixar currículo (PDF) <span aria-hidden="true">↓</span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="trajetoria" class="section" data-reveal>
+      <div class="container">
+        <h2 class="section-title">// Trajetória</h2>
+
+        <div class="path-grid">
+          <article class="path-col glass">
+            <h3>Experiência</h3>
+
+            <div class="entry">
+              <div class="entry-head">
+                <h4>Estagiário — Bloom Soluções</h4>
+                <span class="when">fev/2026 – jul/2026</span>
+              </div>
+              <ul>
+                <li>Emissão e organização de laudos e relatórios técnicos de inspeção veicular, com precisão nas informações registradas.</li>
+                <li>Atendimento a clientes com diferentes perfis de veículos: ônibus, carretas e veículos de autoescola.</li>
+                <li>Conferência e controle de documentação, mantendo os registros organizados e acessíveis à equipe.</li>
+              </ul>
+            </div>
+
+            <div class="entry">
+              <div class="entry-head">
+                <h4>Garçom (freelancer) — Buffet D’Ellas</h4>
+                <span class="when">Nova Lima, MG</span>
+              </div>
+              <ul>
+                <li>Organização e preparação do local para eventos, cumprindo os prazos de montagem definidos pela coordenação.</li>
+                <li>Atendimento ao público e trabalho em equipe para o bom andamento dos serviços durante os eventos.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="path-col glass">
+            <h3>Formação</h3>
+
+            <div class="entry">
+              <div class="entry-head">
+                <h4>Técnico em Desenvolvimento de Sistemas — SENAI</h4>
+                <span class="when">Em andamento</span>
+              </div>
+              <p class="note">Conclusão prevista: julho/2027</p>
+            </div>
+
+            <div class="entry">
+              <div class="entry-head">
+                <h4>Ensino Médio — IEMG</h4>
+                <span class="when">3º ano</span>
+              </div>
+              <p class="note">Instituto de Educação de Minas Gerais. Conclusão prevista: dezembro/2026</p>
+            </div>
+
+            <div class="entry">
+              <div class="entry-head">
+                <h4>Ensino Médio — COTEMIG</h4>
+                <span class="when">1º e 2º anos</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="courses glass">
+          <h3>Cursos e certificações</h3>
+          <ul class="course-list">
+            <li><strong>Imersão Dev — Agentes de IA com Google Gemini</strong><span>Alura + Google · 4 h · set/2025</span></li>
+            <li><strong>Jornada Python</strong><span>Hashtag Treinamentos · 8 h · set/2025</span></li>
+            <li><strong>Intensivão Power BI</strong><span>Hashtag Treinamentos · 8 h · jun/2026</span></li>
+            <li><strong>iNovaStartups Pré-Aceleração</strong><span>Prefeitura de Nova Lima / iNova Startup · 30 h · set/2025. Modelagem de negócio, desenvolvimento de MVP, estudo de mercado, precificação e técnicas de pitch.</span></li>
+            <li><strong>Computer Hardware Basics</strong><span>Cisco Networking Academy · jun/2025</span></li>
+            <li><strong>Minas Summit 2025 — Inovação que move o mundo</strong><span>FCJ Venture Builder · jun/2025</span></li>
+            <li><strong>Manutenção e Configuração de Computadores</strong><span>COTEMIG</span></li>
+            <li><strong>Introdução à Robótica</strong><span>COTEMIG</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projects" class="section" data-reveal>
+      <div class="container">
+        <h2 class="section-title">// Projetos</h2>
+        <p class="section-lead">10 projetos publicados e no ar. Estes são os destaques.</p>
+
+        <div class="projects-grid">
+          <article class="project glass tilt" data-tilt="6">
+            <div class="cover neon" aria-hidden="true"><span class="cover-ico">🍽️</span><span class="badge">No ar</span></div>
+            <div class="content">
+              <h3>Buffet D’Ellas</h3>
+              <p>Site institucional feito a pedido de um buffet do Jardim Canadá (Nova Lima), a partir de briefing real do cliente.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>Cliente real</li></ul>
+            </div>
+            <div class="actions">
+              <a class="btn btn-primary ripple" href="https://tubastre.github.io/BuffetD-Ellas" target="_blank" rel="noopener">Ver site</a>
+            </div>
+          </article>
+
+          <article class="project glass tilt" data-tilt="6">
+            <div class="cover neon" aria-hidden="true"><span class="cover-ico">{ }</span><span class="badge">No ar</span></div>
+            <div class="content">
+              <h3>Portfólio pessoal</h3>
+              <p>Site responsivo com alternador de tema claro/escuro, navegação dinâmica e formulário de contato com máscaras de entrada e validação em JavaScript. É o site que você está vendo agora.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+            <div class="actions">
+              <a class="btn btn-primary ripple" href="https://github.com/tubastre/Portifolio" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </article>
+
+          <article class="project glass tilt" data-tilt="6">
+            <div class="cover neon" aria-hidden="true"><span class="cover-ico">🃏</span></div>
+            <div class="content">
+              <h3>Carta Coringa</h3>
+              <p>Jogo de adivinhação em Python com interface gráfica em Tkinter, sistema de pontuação e contagem de tentativas. Aplica funções, condicionais, números aleatórios e eventos de interface.</p>
+              <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+            </div>
+            <div class="actions">
+              <a class="btn btn-primary ripple" href="https://github.com/tubastre" target="_blank" rel="noopener">Ver no GitHub</a>
+            </div>
+          </article>
+
+          <article class="project glass tilt" data-tilt="6">
+            <div class="cover neon" aria-hidden="true"><span class="cover-ico">🛒</span></div>
+            <div class="content">
+              <h3>Romaneli D’Lux, NizaRolex e LUMA</h3>
+              <p>Três sites de e-commerce multipágina (catálogo, produto, contato e cadastro), com layouts construídos em CSS Grid e Flexbox.</p>
+              <ul class="tags"><li>HTML</li><li>CSS Grid</li><li>Flexbox</li></ul>
+            </div>
+            <div class="actions">
+              <a class="btn btn-primary ripple" href="https://github.com/tubastre" target="_blank" rel="noopener">Ver no GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-ghost ripple" href="https://github.com/tubastre" target="_blank" rel="noopener">Ver todos os projetos no GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS -->
+    <section id="skills" class="section" data-reveal>
+      <div class="container">
+        <h2 class="section-title">// Competências</h2>
+
+        <div class="skills-wrap">
+          <article class="skill-group glass">
+            <h3>Técnicas</h3>
+            <ul class="chips">
+              <li>HTML5</li>
+              <li>CSS3 (Grid e Flexbox)</li>
+              <li>JavaScript</li>
+              <li>Python (Tkinter)</li>
+              <li>Git e GitHub</li>
+              <li>GitHub Pages</li>
+              <li>Design responsivo</li>
+              <li>Lógica de programação</li>
+              <li>Power BI</li>
+              <li>Fundamentos de IA e agentes</li>
+              <li>Hardware e manutenção de computadores</li>
+              <li>Pacote Office</li>
+            </ul>
+          </article>
+
+          <article class="skill-group glass">
+            <h3>Comportamentais</h3>
+            <ul class="chips">
+              <li>Comunicação</li>
+              <li>Trabalho em equipe</li>
+              <li>Organização</li>
+              <li>Resolução de problemas</li>
+              <li>Proatividade</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="langs glass">
+          <span>Idiomas:</span>
+          <span class="chip">Inglês — Básico</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contact" class="section" data-reveal>
+      <div class="container">
+        <h2 class="section-title">// Fale comigo</h2>
+        <p class="section-lead">Busco estágio ou primeiro emprego em desenvolvimento. Escolha o canal que preferir.</p>
+
+        <div class="contact-grid">
+          <aside class="contact-info glass" aria-label="Contatos diretos">
+            <h3>Contato direto</h3>
+            <ul>
+              <li>
+                <span class="k">E-mail</span>
+                <a href="mailto:matheus.lima22684@gmail.com">matheus.lima22684@gmail.com</a>
+                <button type="button" class="mini" id="copyEmail">Copiar</button>
+              </li>
+              <li>
+                <span class="k">WhatsApp</span>
+                <a href="https://wa.me/5531990772324" target="_blank" rel="noopener">(31) 99077-2324</a>
+              </li>
+              <li>
+                <span class="k">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/matheus-santos-711b4230a" target="_blank" rel="noopener">matheus-santos-711b4230a</a>
+              </li>
+              <li>
+                <span class="k">Local</span>
+                <span>Nova Lima, MG</span>
+              </li>
+            </ul>
+          </aside>
+
+          <form id="contactForm" class="glass" novalidate>
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" minlength="2" required aria-describedby="err-nome">
+              <span class="error" id="err-nome" role="alert">Digite ao menos 2 caracteres.</span>
+            </div>
+
+            <div class="field">
+              <label for="telefone">Telefone</label>
+              <input id="telefone" name="telefone" type="tel" inputmode="tel" placeholder="(31) 99999-9999" autocomplete="tel-national" required aria-describedby="err-telefone">
+              <span class="error" id="err-telefone" role="alert">Informe DDD e número, por exemplo (31) 99999-9999.</span>
+            </div>
+
+            <div class="field full">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" inputmode="email" placeholder="voce@exemplo.com" autocomplete="email" required aria-describedby="err-email">
+              <span class="error" id="err-email" role="alert">Informe um e-mail válido.</span>
+            </div>
+
+            <div class="field full">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" maxlength="300" placeholder="Como posso ajudar?" minlength="10" required aria-describedby="err-mensagem"></textarea>
+              <small class="muted"><span id="count">0</span>/300</small>
+              <span class="error" id="err-mensagem" role="alert">Escreva pelo menos 10 caracteres.</span>
+            </div>
+
+            <div class="cta-row full">
+              <button class="btn btn-primary ripple" type="submit" name="canal" value="email">Enviar por e-mail</button>
+              <button class="btn btn-accent ripple" type="submit" name="canal" value="whatsapp">Enviar pelo WhatsApp</button>
+            </div>
+            <p class="form-status full" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <small>© <span id="year">2026</span> Matheus Santos Lima · Nova Lima, MG</small>
+      <div class="social">
+        <a class="chip" href="mailto:matheus.lima22684@gmail.com">E-mail</a>
+        <a class="chip" href="https://wa.me/5531990772324" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="chip" href="https://www.linkedin.com/in/matheus-santos-711b4230a" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="chip" href="https://github.com/tubastre" target="_blank" rel="noopener">GitHub</a>
+        <a class="chip" href="#top">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
